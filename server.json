@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.sci-database.egcc/gcc-energy-price-hub",
+  "description": "Provenance-first GCC energy, utility tariff (Kahramaa, SEC, DEWA, MEW, EWA), solar PPA, SWRO desalination, chemical process economics, EU CBAM, and socio-economic basket MCP server (13 read-only tools).",
+  "status": "active",
+  "version": "0.1.0",
+  "websiteUrl": "https://egcc.sci-database.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://egcc.sci-database.com/api/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Free or research API key from https://egcc.sci-database.com/keys",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
